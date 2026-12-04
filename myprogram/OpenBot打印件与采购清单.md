@@ -23,8 +23,8 @@
 | --- | --- | --- | --- | --- |
 | 待打印 | 底盘下壳 | [body_bottom.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/diy/cad/regular_body/body_bottom.stl) | 1 | 安装电机、驱动板、电池等 |
 | 待打印 | 底盘上盖 | [body_top.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/diy/cad/regular_body/body_top.stl) | 1 | 封闭底盘、固定手机架 |
-| 待打印 | 手机架下座／立柱 | [phone_mount_bottom.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/phone_mount/phone_mount_bottom.stl) | 1 | 固定在上盖上 |
-| 待打印 | 手机架滑动夹头 | [phone_mount_top.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/phone_mount/phone_mount_top.stl) | 1 | 配合橡皮筋或弹簧夹紧手机 |
+| 已打印 | 手机架下座／立柱 | [phone_mount_bottom.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/phone_mount/phone_mount_bottom.stl) | 1 | 固定在上盖上 |
+| 已打印 | 手机架滑动夹头 | [phone_mount_top.stl](https://github.com/ob-f/OpenBot/blob/52f2b2a91660eee499ab667bbc89342e6962aec6/body/phone_mount/phone_mount_top.stl) | 1 | 配合橡皮筋或弹簧夹紧手机 |
 
 打印顺序建议：**手机架小件试装 → 底盘下壳 → 上盖**。手机的宽度、厚度和带壳尺寸先核对；不要缩放整个车身来迁就打印范围，否则电机孔、螺母槽等都会变尺寸。
 
